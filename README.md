@@ -12,12 +12,11 @@
    |                                                         |
    |     interests : agentic ai workflows, llms & rag        |
    |                 full-stack & cloud systems              |
-   |                 silicon verification (sv / formal)      |
    |                 web3 & zero-knowledge proofs            |
    |                                                         |
-   |     stack     : python · typescript · java · sv         |
+   |     stack     : python · typescript · java · js         |
    |                 fastapi · next.js · docker · aws        |
-   |                 pytorch · verilator · z3 · circom       |
+   |                 pytorch · postgresql · redis            |
    |                                                         |
    |     status    : building clean, functional systems      |
     \                                                       / \
